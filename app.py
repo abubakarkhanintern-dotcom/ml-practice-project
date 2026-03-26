@@ -1,3 +1,3 @@
-print("Hotfix + Feature merged")
+print("Hotfix on main 🚨")
 
 
